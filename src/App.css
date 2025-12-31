@@ -1,0 +1,100 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f7fa;
+}
+
+
+.navbar {
+  background: #600505;
+  color: rgb(241, 224, 224);
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+
+.pricing-section {
+  text-align: center;
+  padding: 50px 20px;
+  background: #dce4b7;
+}
+
+.pricing-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.pricing-card {
+  background: rgb(255, 255, 255);
+  padding: 30px;
+  width: 260px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  position: relative;
+}
+
+.pricing-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.pricing-card button {
+  margin-top: 15px;
+  padding: 10px;
+  width: 100%;
+  background: #76790e;
+  color: rgb(26, 5, 40);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.popular {
+  border: 2px solid #8e66de;
+}
+
+.badge {
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: orange;
+  color: rgb(41, 7, 65);
+  padding: 5px 10px;
+  font-size: 12px;
+  border-radius: 5px;
+}
+
+
+.comparison {
+  padding: 40px;
+  text-align: center;
+}
+
+table {
+  width: 80%;
+  margin: auto;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 12px;
+}
+
+
+.footer {
+  background: #1976d2;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
